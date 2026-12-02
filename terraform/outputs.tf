@@ -12,3 +12,8 @@ output "website_https_url" {
   description = "Public HTTPS URL for HappyTail."
   value       = "https://${aws_cloudfront_distribution.website.domain_name}"
 }
+
+output "github_actions_role_arn" {
+  description = "IAM role ARN to set as the AWS_ROLE_ARN GitHub repository variable."
+  value       = aws_iam_role.github_actions_deploy.arn
+}
