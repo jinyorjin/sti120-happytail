@@ -8,6 +8,7 @@
         | <RouterLink to="/tips" class="text-light mx-2">Tips</RouterLink> |
         <RouterLink to="/contact" class="text-light mx-2">Contact</RouterLink>
       </nav>
+      <p class="small mt-2 mb-0">Deployed on AWS with Terraform and GitHub Actions</p>
     </div>
   </footer>
 </template>
